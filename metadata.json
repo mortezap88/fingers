@@ -1,0 +1,6 @@
+{
+  "name": "Manus",
+  "description": "An interactive 3D anatomical study of a realistic, living human hand with sculpted skin, subsurface scattering, visible pulse, fingernails, and expressive articulation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
